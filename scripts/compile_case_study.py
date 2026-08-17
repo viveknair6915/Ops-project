@@ -803,10 +803,10 @@ def compile_html_case_study():
 
   <nav class="top-nav">
     <div class="container nav-content">
-      <span class="nav-brand">🌐 100-App AI Product Ops</span>
+      <span class="nav-brand" style="cursor: pointer;" onclick="window.scrollTo(0, 0)">🌐 100-App AI Product Ops</span>
       <div class="nav-links">
-        <a href="#" class="nav-btn active">📊 Case Study</a>
-        <a href="/web/index.html" class="nav-btn btn-highlight">🤖 Launch Interactive Agent UI &rarr;</a>
+        <a href="/" class="nav-btn active" onclick="window.scrollTo(0, 0); return false;">📊 Case Study</a>
+        <a href="/web/index.html" class="nav-btn btn-highlight" onclick="if (location.protocol === 'file:') {{ location.href = '../web/index.html'; return false; }}">🤖 Launch Interactive Agent UI &rarr;</a>
       </div>
     </div>
   </nav>
