@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/output/case-study.html" },
+    { "source": "/case-study", "destination": "/output/case-study.html" },
+    { "source": "/web", "destination": "/web/index.html" },
+    { "source": "/api/(.*)", "destination": "main.py" }
+  ]
+}
