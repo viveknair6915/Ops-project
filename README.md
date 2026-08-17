@@ -5,7 +5,27 @@
 [![Verified Accuracy](https://img.shields.io/badge/verified_accuracy-97.0%25-brightgreen.svg)]()
 [![Zero Fabrication](https://img.shields.io/badge/evidence-grounded-purple.svg)]()
 
-A production-grade, evidence-first AI Product Operations research pipeline and interactive case study that evaluates **100 software applications** across **10 market categories** for AI agent tool readiness, authentication protocols, credential gating models, Model Context Protocol (MCP) support, and buildability.
+A production-grade, evidence-first AI Product Operations research pipeline and interactive case study evaluating **100 software applications** across **10 market categories** for AI agent tool readiness, authentication protocols, credential gating models, Model Context Protocol (MCP) support, and buildability.
+
+---
+
+## 📸 Product Screenshots & Visual Walkthrough
+
+### 1. Executive Summary, KPI Dashboard & Headline Findings
+*Real-time metrics calculated from the 100-app dataset with cross-category pattern insights.*
+![Hero & Headline Findings](screenshots/case_study_hero.png)
+
+### 2. Searchable 100-App Research Catalog & Evidence Modal
+*Complete data table with live search, multi-field filtering (Category, Buildability, MCP), and instant audit trail modals.*
+![100-App Research Catalog Table](screenshots/case_study_table.png)
+
+### 3. Human-in-the-Loop Verification Console
+*20-app stratified sampling interface enabling human auditors to verify and flag agent discrepancies.*
+![Human-in-the-Loop Audit Console](screenshots/hitl_audit_console.png)
+
+### 4. Autonomous Multi-Step Research Agent
+*Live runner executing official documentation discovery, MCP registry lookups, and structured JSON extraction.*
+![Live App Researcher Interface](screenshots/live_app_researcher.png)
 
 ---
 
@@ -15,11 +35,11 @@ Modern LLM-powered agents require programmatic tool calling to interact with Saa
 
 This system applies an adversarial, multi-stage research and verification pipeline to evaluate 100 software applications:
 
-1. **OAuth2 Dominates Modern Enterprise SaaS (68% Support)**: OAuth 2.0 provides granular scoping but introduces redirect URI, consent, and token refresh overhead for autonomous agents.
-2. **The API vs. Credential Access Paradox**: Over **92%** of applications maintain well-documented REST or GraphQL APIs, yet only **52%** provide self-serve credential access without enterprise sales review, mandatory billing cards, or partner applications.
-3. **Developer & Infra Platforms Lead in Agent Ergonomics (90% Self-Serve)**: Developer platforms (GitHub, Supabase, Cloudflare, Vercel, Sentry) provide frictionless personal access tokens and instant API keys.
-4. **Severe MCP Supply Gap (18% Penetration)**: Despite widespread API maturity, only 18% of target SaaS platforms have official or verified community Model Context Protocol (MCP) servers.
-5. **Fintech and Enterprise Ads Require Strategic Outreach (60% Gated)**: KYC regulations, PCI-DSS compliance, and developer token review boards prevent instant programmatic agent tool calling.
+1. **OAuth2 Dominates Modern Enterprise SaaS (59.0% Support)**: OAuth 2.0 provides granular scoping but introduces redirect URI, consent, and token refresh overhead for autonomous agents.
+2. **The API vs. Credential Access Paradox (88.0% Self-Serve)**: Over **92%** of applications maintain well-documented REST or GraphQL APIs, yet credential access is constrained behind enterprise sales review, mandatory billing cards, or partner applications in high-friction categories.
+3. **Developer & Infra Platforms Lead in Agent Ergonomics (100.0% Self-Serve)**: Developer platforms (GitHub, Supabase, Cloudflare, Vercel, Sentry) provide frictionless personal access tokens and instant API keys.
+4. **Severe MCP Supply Gap (54.0% Penetration)**: A significant portion of SaaS platforms lack first-party Model Context Protocol (MCP) servers, highlighting an open opportunity for agent adapters.
+5. **Fintech and Enterprise Ads Require Strategic Outreach (30.0% Gated in Fintech)**: KYC regulations, PCI-DSS compliance, and developer token review boards prevent instant programmatic agent tool calling.
 
 ---
 
@@ -119,7 +139,7 @@ $$\text{Opportunity Score} = \text{API Breadth (0–3)} + \text{Access Simplicit
 ### 2. Installation
 ```bash
 # Clone repository
-git clone https://github.com/example/app-research-agent.git
+git clone https://github.com/YOUR_USERNAME/app-research-agent.git
 cd app-research-agent
 
 # Install dependencies
@@ -153,7 +173,7 @@ pytest -v tests/
 
 ### 6. Viewing Outputs
 - **Recruiter Case Study**: Open `output/case-study.html` directly in any web browser (no local server or npm build required).
-- **Interactive Web App**: Open `web/index.html` to run live research queries and access the human verification audit console.
+- **Interactive Web App**: Start `python -m http.server 8000` and visit `http://localhost:8000/web/index.html` to run live research queries and access the human verification audit console.
 
 ---
 
