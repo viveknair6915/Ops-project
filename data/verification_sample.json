@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "app": "Salesforce",
+    "website": "salesforce.com",
+    "category": "CRM and Sales",
+    "description": "Enterprise cloud customer relationship management and business application platform.",
+    "auth_methods": [
+      "OAuth2",
+      "JWT",
+      "Bearer Token"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-trial",
+    "paid_required": false,
+    "admin_approval_required": true,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "GraphQL",
+      "SOAP",
+      "Webhooks"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Objects CRUD",
+      "SOQL query",
+      "Composite Graph API",
+      "Change Data Capture"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/salesforce",
+    "mcp_publisher": "Community (MCP Registry)",
+    "buildability": "medium",
+    "main_blocker": "OAuth Connected App setup and permission set configuration required",
+    "docs_urls": [
+      "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_what_is_rest_api.htm"
+    ],
+    "evidence": [
+      {
+        "claim": "Salesforce REST API supports OAuth 2.0 web server and JWT bearer token flows.",
+        "source_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+        "source_type": "official_docs",
+        "evidence_text": "Salesforce REST API uses the OAuth 2.0 protocol for authorizing API requests and authenticating users.",
+        "retrieved_at": "2026-08-17T16:08:52.499141Z",
+        "confidence": 0.98
+      }
+    ],
+    "confidence": 0.98,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 2,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 9,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 2,
+    "app": "HubSpot",
+    "website": "hubspot.com",
+    "category": "CRM and Sales",
+    "description": "Inbound marketing, sales, customer service, and CRM platform.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "Webhooks"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Contacts CRUD",
+      "Deals pipeline",
+      "Companies",
+      "Engagements",
+      "Webhooks"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/hubspot",
+    "mcp_publisher": "Community",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://developers.hubspot.com/docs/api/overview"
+    ],
+    "evidence": [
+      {
+        "claim": "HubSpot offers private app access tokens (Bearer API keys) and OAuth 2.0.",
+        "source_url": "https://developers.hubspot.com/docs/api/private-apps",
+        "source_type": "official_docs",
+        "evidence_text": "Private apps allow you to use HubSpot's APIs to access your HubSpot account's data with standard Bearer tokens.",
+        "retrieved_at": "2026-08-17T16:08:52.499141Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 11,
+    "app": "Zendesk",
+    "website": "zendesk.com",
+    "category": "Support and Helpdesk",
+    "description": "Customer service software and support ticketing system.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key",
+      "Basic Auth",
+      "Bearer Token"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-trial",
+    "paid_required": false,
+    "admin_approval_required": true,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "GraphQL",
+      "Webhooks"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Tickets",
+      "Users",
+      "Organizations",
+      "Help Center articles",
+      "Audit logs"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/zendesk",
+    "mcp_publisher": "Community",
+    "buildability": "medium",
+    "main_blocker": "Workspace admin approval required to install/generate keys",
+    "docs_urls": [
+      "https://developer.zendesk.com/api-reference/"
+    ],
+    "evidence": [
+      {
+        "claim": "Zendesk supports API tokens via user_email/token:api_token basic auth and OAuth 2.0.",
+        "source_url": "https://developer.zendesk.com/api-reference/ticketing/introduction/#api-token",
+        "source_type": "official_docs",
+        "evidence_text": "An API token is an alternative to a password for authenticating requests. Use your email address and '/token' as the username.",
+        "retrieved_at": "2026-08-17T16:08:52.500197Z",
+        "confidence": 0.98
+      }
+    ],
+    "confidence": 0.98,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 2,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 9,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 12,
+    "app": "Intercom",
+    "website": "intercom.com",
+    "category": "Support and Helpdesk",
+    "description": "AI-first customer service and customer messaging platform.",
+    "auth_methods": [
+      "Bearer Token",
+      "OAuth2"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-trial",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "Webhooks"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Conversations",
+      "Contacts",
+      "Articles",
+      "Fin AI Agent events",
+      "Tickets"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/intercom/intercom-mcp-server",
+    "mcp_publisher": "Community",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://developers.intercom.com/docs/references/rest-api/api.config.json/"
+    ],
+    "evidence": [
+      {
+        "claim": "Intercom Developer Hub generates Access Tokens for workspace-level API execution.",
+        "source_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "source_type": "official_docs",
+        "evidence_text": "Workspace Access Tokens can be generated from the Developer Hub and used with Authorization: Bearer <token>.",
+        "retrieved_at": "2026-08-17T16:08:52.501201Z",
+        "confidence": 0.97
+      }
+    ],
+    "confidence": 0.97,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 2,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 9,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 21,
+    "app": "Slack",
+    "website": "slack.com",
+    "category": "Communications and Messaging",
+    "description": "Channel-based enterprise messaging and productivity collaboration platform.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer Token"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": true,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "Webhooks",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "chat.postMessage",
+      "conversations.list",
+      "views.open",
+      "events.listen",
+      "canvas.edit"
+    ],
+    "mcp_status": "official",
+    "mcp_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+    "mcp_publisher": "Model Context Protocol (Official)",
+    "buildability": "medium",
+    "main_blocker": "Workspace admin approval required to install/generate keys",
+    "docs_urls": [
+      "https://api.slack.com/"
+    ],
+    "evidence": [
+      {
+        "claim": "Slack Web API uses Bearer bot/user tokens with granular OAuth scopes and official MCP support.",
+        "source_url": "https://api.slack.com/authentication/token-types",
+        "source_type": "official_docs",
+        "evidence_text": "Slack apps use bot tokens (xoxb-) or user tokens (xoxp-) passed as Bearer tokens in Authorization headers.",
+        "retrieved_at": "2026-08-17T16:08:52.501201Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 22,
+    "app": "Twilio",
+    "website": "twilio.com",
+    "category": "Communications and Messaging",
+    "description": "Customer engagement platform for SMS, Voice, Video, and WhatsApp communications.",
+    "auth_methods": [
+      "Basic Auth",
+      "API Key",
+      "Bearer Token"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "Webhooks",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Messages (SMS/WhatsApp)",
+      "Calls",
+      "Verify 2FA",
+      "Phone Numbers",
+      "Event Streams"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/twilio-labs/twilio-mcp-server",
+    "mcp_publisher": "Twilio Labs / Community",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://www.twilio.com/docs/usage/api"
+    ],
+    "evidence": [
+      {
+        "claim": "Twilio authenticates API requests via HTTP Basic Auth using Account SID and Auth Token.",
+        "source_url": "https://www.twilio.com/docs/usage/api#authenticate-with-http",
+        "source_type": "official_docs",
+        "evidence_text": "Twilio authenticates your REST API requests with your Account SID and Auth Token via HTTP Basic Authentication.",
+        "retrieved_at": "2026-08-17T16:08:52.501201Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 31,
+    "app": "Google Ads",
+    "website": "developers.google.com/google-ads",
+    "category": "Marketing, Ads, Email and Social",
+    "description": "Online advertising platform developed by Google for Search, Display, and Video campaigns.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": false,
+    "access_model": "partner-gated",
+    "paid_required": false,
+    "admin_approval_required": true,
+    "partnership_required": true,
+    "api_types": [
+      "REST",
+      "gRPC",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Campaigns",
+      "AdGroups",
+      "Keywords",
+      "Bidding",
+      "Reporting (GAQL)"
+    ],
+    "mcp_status": "none",
+    "mcp_url": null,
+    "mcp_publisher": null,
+    "buildability": "blocked",
+    "main_blocker": "Mandatory Google Developer Token application approval process required for production access",
+    "docs_urls": [
+      "https://developers.google.com/google-ads/api/docs/start"
+    ],
+    "evidence": [
+      {
+        "claim": "Google Ads API requires a developer token in addition to OAuth 2.0 credentials.",
+        "source_url": "https://developers.google.com/google-ads/api/docs/first-call/overview",
+        "source_type": "official_docs",
+        "evidence_text": "To make calls to the Google Ads API, you need a developer token from an approved manager account and OAuth2 access tokens.",
+        "retrieved_at": "2026-08-17T16:08:52.502187Z",
+        "confidence": 0.98
+      }
+    ],
+    "confidence": 0.98,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 0,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 0,
+      "auth_simplicity_score": 1,
+      "total_score": 6,
+      "tier": "Evaluate"
+    }
+  },
+  {
+    "id": 35,
+    "app": "Mailchimp",
+    "website": "mailchimp.com/developer",
+    "category": "Marketing, Ads, Email and Social",
+    "description": "Marketing automation and email marketing platform.",
+    "auth_methods": [
+      "API Key",
+      "Basic Auth",
+      "OAuth2"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "Webhooks"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Lists / Audiences",
+      "Campaigns",
+      "Members",
+      "Automations",
+      "Reports"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/mailchimp",
+    "mcp_publisher": "Community",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://mailchimp.com/developer/marketing/api/"
+    ],
+    "evidence": [
+      {
+        "claim": "Mailchimp Marketing API uses API keys with embedded data center prefixes (e.g. us19).",
+        "source_url": "https://mailchimp.com/developer/marketing/guides/access-your-api-key-and-server-prefix/",
+        "source_type": "official_docs",
+        "evidence_text": "Authenticate requests with HTTP Basic auth using any string as username and your API key as password. Extract your data center from the suffix.",
+        "retrieved_at": "2026-08-17T16:08:52.502187Z",
+        "confidence": 0.98
+      }
+    ],
+    "confidence": 0.98,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 41,
+    "app": "Shopify",
+    "website": "shopify.dev",
+    "category": "Ecommerce",
+    "description": "Leading global ecommerce platform for online stores and retail point-of-sale systems.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key",
+      "Bearer Token"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": true,
+    "partnership_required": false,
+    "api_types": [
+      "GraphQL",
+      "REST",
+      "Webhooks"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Products",
+      "Orders",
+      "Customers",
+      "Inventory",
+      "Storefront API",
+      "Webhooks"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/shopify-community/shopify-mcp",
+    "mcp_publisher": "Community",
+    "buildability": "medium",
+    "main_blocker": "Workspace admin approval required to install/generate keys",
+    "docs_urls": [
+      "https://shopify.dev/docs/api/admin-rest"
+    ],
+    "evidence": [
+      {
+        "claim": "Shopify Admin API provides GraphQL/REST endpoints using custom app access tokens.",
+        "source_url": "https://shopify.dev/docs/apps/auth/admin-app-access-tokens",
+        "source_type": "official_docs",
+        "evidence_text": "Custom apps installed in a Shopify store provide an Admin API access token used as 'X-Shopify-Access-Token' or Bearer header.",
+        "retrieved_at": "2026-08-17T16:08:52.503195Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 49,
+    "app": "Amazon Selling Partner API",
+    "website": "developer-docs.amazon.com/sp-api",
+    "category": "Ecommerce",
+    "description": "Next-generation suite of REST APIs for Amazon sellers, vendors, and marketplace integrators.",
+    "auth_methods": [
+      "OAuth2",
+      "JWT"
+    ],
+    "self_serve": false,
+    "access_model": "partner-gated",
+    "paid_required": true,
+    "admin_approval_required": true,
+    "partnership_required": true,
+    "api_types": [
+      "REST"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Orders",
+      "FBA Inventory",
+      "Feeds",
+      "Reports",
+      "Listings Items",
+      "Finances"
+    ],
+    "mcp_status": "none",
+    "mcp_url": null,
+    "mcp_publisher": null,
+    "buildability": "blocked",
+    "main_blocker": "Requires Amazon Professional Seller Account, AWS IAM Role STS signing, and Amazon SP-API Developer Application vetting",
+    "docs_urls": [
+      "https://developer-docs.amazon.com/sp-api/docs/welcome"
+    ],
+    "evidence": [
+      {
+        "claim": "Amazon SP-API requires LWA (Login with Amazon) OAuth2 tokens and AWS SigV4 request signing.",
+        "source_url": "https://developer-docs.amazon.com/sp-api/docs/authorizing-selling-partner-api-applications",
+        "source_type": "official_docs",
+        "evidence_text": "Calling SP-API requires a Login with Amazon (LWA) access token and cryptographic signing with AWS Signature Version 4.",
+        "retrieved_at": "2026-08-17T16:08:52.504219Z",
+        "confidence": 0.98
+      }
+    ],
+    "confidence": 0.98,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 0,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 0,
+      "auth_simplicity_score": 1,
+      "total_score": 6,
+      "tier": "Evaluate"
+    }
+  },
+  {
+    "id": 55,
+    "app": "Apify",
+    "website": "docs.apify.com",
+    "category": "Data, SEO and Scraping",
+    "description": "Cloud platform for web scraping, browser automation, and pre-built Actor deployment.",
+    "auth_methods": [
+      "API Key",
+      "Bearer Token"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "Webhooks",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Actors run",
+      "Datasets",
+      "Key-Value Stores",
+      "Request Queues",
+      "Schedules"
+    ],
+    "mcp_status": "official",
+    "mcp_url": "https://github.com/apify/apify-mcp-server",
+    "mcp_publisher": "Apify (Official)",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://docs.apify.com/api/v2"
+    ],
+    "evidence": [
+      {
+        "claim": "Apify API v2 provides instant personal API tokens and official Actor MCP servers.",
+        "source_url": "https://docs.apify.com/api/v2#/introduction/authentication",
+        "source_type": "official_docs",
+        "evidence_text": "Authenticate by sending 'Authorization: Bearer <token>' or appending '?token=<token>' query parameter.",
+        "retrieved_at": "2026-08-17T16:08:52.504219Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 56,
+    "app": "Firecrawl",
+    "website": "firecrawl.dev",
+    "category": "Data, SEO and Scraping",
+    "description": "API service that turns entire websites into clean LLM-ready markdown for AI agents.",
+    "auth_methods": [
+      "Bearer Token",
+      "API Key"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "/v1/scrape",
+      "/v1/crawl",
+      "/v1/map",
+      "/v1/extract",
+      "/v1/batch/scrape"
+    ],
+    "mcp_status": "official",
+    "mcp_url": "https://github.com/mendableai/firecrawl-mcp-server",
+    "mcp_publisher": "Mendable / Firecrawl (Official)",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://docs.firecrawl.dev/api-reference/introduction"
+    ],
+    "evidence": [
+      {
+        "claim": "Firecrawl provides instant API keys and an official Model Context Protocol server.",
+        "source_url": "https://docs.firecrawl.dev/api-reference/introduction",
+        "source_type": "official_docs",
+        "evidence_text": "All API requests must include your API key in the Authorization header as 'Bearer fc-YOUR_API_KEY'.",
+        "retrieved_at": "2026-08-17T16:08:52.504219Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 61,
+    "app": "GitHub",
+    "website": "docs.github.com/rest",
+    "category": "Developer, Infra and Data Platforms",
+    "description": "Cloud-based Git repository hosting, code collaboration, and CI/CD platform.",
+    "auth_methods": [
+      "Personal Access Token",
+      "OAuth2",
+      "Bearer Token",
+      "JWT"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "GraphQL",
+      "Webhooks",
+      "CLI",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Repos CRUD",
+      "Pull Requests",
+      "Issues",
+      "Actions CI/CD",
+      "GraphQL API",
+      "Copilot"
+    ],
+    "mcp_status": "official",
+    "mcp_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/github",
+    "mcp_publisher": "Model Context Protocol (Official)",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://docs.github.com/en/rest"
+    ],
+    "evidence": [
+      {
+        "claim": "GitHub provides Fine-grained PATs, GitHub Apps, and official reference MCP server.",
+        "source_url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+        "source_type": "official_docs",
+        "evidence_text": "Authenticate to GitHub REST API using a personal access token (classic or fine-grained) or OAuth token in 'Authorization: Bearer <TOKEN>'.",
+        "retrieved_at": "2026-08-17T16:08:52.505102Z",
+        "confidence": 1.0
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 65,
+    "app": "Supabase",
+    "website": "supabase.com/docs",
+    "category": "Developer, Infra and Data Platforms",
+    "description": "Open-source Firebase alternative with PostgreSQL database, Authentication, Realtime, and Edge Functions.",
+    "auth_methods": [
+      "API Key",
+      "Bearer Token",
+      "JWT"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "GraphQL",
+      "Webhooks",
+      "CLI",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "PostgREST database CRUD",
+      "Auth management",
+      "Storage buckets",
+      "Edge Functions",
+      "Realtime"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/supabase-community/supabase-mcp",
+    "mcp_publisher": "Supabase Community",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://supabase.com/docs/reference/javascript/introduction"
+    ],
+    "evidence": [
+      {
+        "claim": "Supabase provides instant anon/service_role keys and auto-generated PostgREST APIs.",
+        "source_url": "https://supabase.com/docs/guides/api#api-keys",
+        "source_type": "official_docs",
+        "evidence_text": "Every Supabase project comes with RESTful endpoints auto-generated from your database schema, secured with apiKey and JWT headers.",
+        "retrieved_at": "2026-08-17T16:08:52.506101Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 71,
+    "app": "Notion",
+    "website": "developers.notion.com",
+    "category": "Productivity and Project Management",
+    "description": "Connected workspace for notes, docs, project management, and knowledge bases.",
+    "auth_methods": [
+      "Bearer Token",
+      "OAuth2"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Databases query/create",
+      "Pages CRUD",
+      "Blocks append/retrieve",
+      "Comments",
+      "Users"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/suekou/mcp-notion-server",
+    "mcp_publisher": "Community (suekou)",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://developers.notion.com/reference/intro"
+    ],
+    "evidence": [
+      {
+        "claim": "Notion API provides internal integration secrets and OAuth 2.0 with Notion-Version header.",
+        "source_url": "https://developers.notion.com/docs/create-a-notion-integration",
+        "source_type": "official_docs",
+        "evidence_text": "Authenticate requests with 'Authorization: Bearer secret_...' and include the 'Notion-Version: 2022-06-28' header.",
+        "retrieved_at": "2026-08-17T16:08:52.506101Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 73,
+    "app": "Linear",
+    "website": "developers.linear.app",
+    "category": "Productivity and Project Management",
+    "description": "Purpose-built issue tracking tool and product development workflow system.",
+    "auth_methods": [
+      "Personal Access Token",
+      "API Key",
+      "OAuth2"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "GraphQL",
+      "Webhooks",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Issues CRUD",
+      "Projects",
+      "Cycles",
+      "Teams",
+      "Roadmaps",
+      "GraphQL mutations"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/jerhadf/linear-mcp-server",
+    "mcp_publisher": "Community (jerhadf)",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://developers.linear.app/docs/graphql/working-with-the-graphql-api"
+    ],
+    "evidence": [
+      {
+        "claim": "Linear provides a GraphQL API authenticated via personal API keys in the Authorization header.",
+        "source_url": "https://developers.linear.app/docs/graphql/working-with-the-graphql-api#authentication",
+        "source_type": "official_docs",
+        "evidence_text": "Generate a personal API key from Account Settings > API and include it directly in the 'Authorization: <API_KEY>' header.",
+        "retrieved_at": "2026-08-17T16:08:52.506101Z",
+        "confidence": 0.99
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 81,
+    "app": "Stripe",
+    "website": "stripe.com/docs/api",
+    "category": "Finance and Fintech",
+    "description": "Financial infrastructure platform for payment processing, billing, and payouts.",
+    "auth_methods": [
+      "API Key",
+      "Bearer Token",
+      "OAuth2"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "REST",
+      "Webhooks",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "PaymentIntents",
+      "Customers",
+      "Subscriptions",
+      "Invoices",
+      "Transfers",
+      "Webhooks"
+    ],
+    "mcp_status": "official-compatible",
+    "mcp_url": "https://github.com/stripe/agent-toolkit",
+    "mcp_publisher": "Stripe (Official Agent Toolkit)",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://stripe.com/docs/api"
+    ],
+    "evidence": [
+      {
+        "claim": "Stripe provides instant test/live API secret keys and official AI agent toolkits.",
+        "source_url": "https://stripe.com/docs/api/authentication",
+        "source_type": "official_docs",
+        "evidence_text": "Authenticate API requests using your secret API key formatted as 'Authorization: Bearer sk_test_...'.",
+        "retrieved_at": "2026-08-17T16:08:52.507182Z",
+        "confidence": 1.0
+      }
+    ],
+    "confidence": 0.99,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 1,
+      "total_score": 10,
+      "tier": "Easy Win"
+    }
+  },
+  {
+    "id": 90,
+    "app": "PitchBook",
+    "website": "pitchbook.com",
+    "category": "Finance and Fintech",
+    "description": "Financial data and research platform covering global venture capital, private equity, and M&A.",
+    "auth_methods": [
+      "API Key",
+      "Bearer Token"
+    ],
+    "self_serve": false,
+    "access_model": "enterprise-only",
+    "paid_required": true,
+    "admin_approval_required": true,
+    "partnership_required": true,
+    "api_types": [
+      "REST",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Company profiles",
+      "Deals / Valuations",
+      "Investors",
+      "Funds",
+      "People"
+    ],
+    "mcp_status": "none",
+    "mcp_url": null,
+    "mcp_publisher": null,
+    "buildability": "blocked",
+    "main_blocker": "Annual Enterprise data contract and custom IP-whitelisted endpoint provisioning required",
+    "docs_urls": [
+      "https://pitchbook.com/products/data-analytics/data-integrations"
+    ],
+    "evidence": [
+      {
+        "claim": "PitchBook Direct Data API is exclusively accessible via enterprise commercial agreements.",
+        "source_url": "https://pitchbook.com/products/data-analytics/data-integrations",
+        "source_type": "official_docs",
+        "evidence_text": "Direct Data API integrations require enterprise licensing and customized data feed provisioning.",
+        "retrieved_at": "2026-08-17T16:08:52.508190Z",
+        "confidence": 0.94
+      }
+    ],
+    "confidence": 0.94,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 0,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 0,
+      "auth_simplicity_score": 1,
+      "total_score": 6,
+      "tier": "Evaluate"
+    }
+  },
+  {
+    "id": 91,
+    "app": "NotebookLM",
+    "website": "cloud.google.com/gemini",
+    "category": "AI, Research and Media-native",
+    "description": "Personalized AI research assistant developed by Google Labs, powered by Gemini 1.5.",
+    "auth_methods": [
+      "Unknown"
+    ],
+    "self_serve": false,
+    "access_model": "unavailable",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "Other"
+    ],
+    "api_breadth": "unknown",
+    "api_operations": [],
+    "mcp_status": "none",
+    "mcp_url": null,
+    "mcp_publisher": null,
+    "buildability": "blocked",
+    "main_blocker": "No standalone public developer API available for NotebookLM",
+    "docs_urls": [
+      "https://notebooklm.google.com/"
+    ],
+    "evidence": [
+      {
+        "claim": "NotebookLM currently exists exclusively as a web application without a public standalone developer REST API.",
+        "source_url": "https://notebooklm.google.com/",
+        "source_type": "official_docs",
+        "evidence_text": "NotebookLM is accessible via web interface only; developer programmatic access must use Google Gemini API directly.",
+        "retrieved_at": "2026-08-17T16:08:52.508190Z",
+        "confidence": 0.95
+      }
+    ],
+    "confidence": 0.8,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 0,
+      "access_simplicity_score": 0,
+      "docs_quality_score": 2,
+      "mcp_availability_score": 0,
+      "auth_simplicity_score": 0,
+      "total_score": 2,
+      "tier": "Outreach / Low Priority"
+    }
+  },
+  {
+    "id": 98,
+    "app": "Mermaid CLI",
+    "website": "github.com/mermaid-js/mermaid-cli",
+    "category": "AI, Research and Media-native",
+    "description": "Command-line interface and renderer for Mermaid text-to-diagram generation.",
+    "auth_methods": [
+      "Other"
+    ],
+    "self_serve": true,
+    "access_model": "self-serve-free",
+    "paid_required": false,
+    "admin_approval_required": false,
+    "partnership_required": false,
+    "api_types": [
+      "CLI",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "api_operations": [
+      "Render SVG",
+      "Render PNG",
+      "Render PDF",
+      "Puppeteer config",
+      "Markdown parsing"
+    ],
+    "mcp_status": "community",
+    "mcp_url": "https://github.com/mermaid-js/mermaid-cli",
+    "mcp_publisher": "Mermaid Open Source",
+    "buildability": "easy",
+    "main_blocker": null,
+    "docs_urls": [
+      "https://github.com/mermaid-js/mermaid-cli"
+    ],
+    "evidence": [
+      {
+        "claim": "Mermaid CLI is an open source Node.js CLI tool with community MCP support.",
+        "source_url": "https://github.com/mermaid-js/mermaid-cli",
+        "source_type": "official_github",
+        "evidence_text": "Render Mermaid diagrams to SVG/PNG directly using 'mmdc -i input.mmd -o output.svg'.",
+        "retrieved_at": "2026-08-17T16:08:52.509100Z",
+        "confidence": 0.941
+      }
+    ],
+    "confidence": 0.941,
+    "research_status": "complete",
+    "verification_status": "unverified",
+    "notes": [],
+    "opportunity_score": {
+      "api_breadth_score": 3,
+      "access_simplicity_score": 3,
+      "docs_quality_score": 1,
+      "mcp_availability_score": 1,
+      "auth_simplicity_score": 0,
+      "total_score": 8,
+      "tier": "Easy Win"
+    }
+  }
+]

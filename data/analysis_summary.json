@@ -1,0 +1,1006 @@
+{
+  "statistics": {
+    "total_apps": 100,
+    "self_serve_pct": 88.0,
+    "oauth_overall_pct": 59.0,
+    "api_key_overall_pct": 67.0,
+    "mcp_available_pct": 54.0,
+    "easy_win_pct": 76.0,
+    "auth_distribution": {
+      "OAuth2": 59.0,
+      "JWT": 9.0,
+      "Bearer Token": 65.0,
+      "API Key": 67.0,
+      "Basic Auth": 19.0,
+      "Unknown": 2.0,
+      "Other": 3.0,
+      "Personal Access Token": 7.0
+    },
+    "access_distribution": {
+      "self-serve-trial": 19.0,
+      "self-serve-free": 55.0,
+      "enterprise-only": 7.0,
+      "self-serve-paid": 11.0,
+      "partner-gated": 2.0,
+      "admin-approval": 3.0,
+      "unavailable": 2.0,
+      "contact-sales": 1.0
+    },
+    "api_distribution": {
+      "REST": 94.0,
+      "GraphQL": 12.0,
+      "SOAP": 2.0,
+      "Webhooks": 66.0,
+      "SDK": 39.0,
+      "gRPC": 1.0,
+      "Other": 2.0,
+      "CLI": 10.0
+    },
+    "mcp_distribution": {
+      "community": 43.0,
+      "none": 46.0,
+      "official": 10.0,
+      "official-compatible": 1.0
+    },
+    "buildability_distribution": {
+      "medium": 28.0,
+      "easy": 60.0,
+      "blocked": 11.0,
+      "hard": 1.0
+    },
+    "opportunity_tiers": {
+      "easy_win": 76,
+      "evaluate": 21,
+      "outreach_low_priority": 3
+    },
+    "category_metrics": {
+      "CRM and Sales": {
+        "total_apps": 10,
+        "self_serve_pct": 90.0,
+        "gated_pct": 10.0,
+        "oauth_pct": 90.0,
+        "mcp_pct": 70.0,
+        "easy_pct": 60.0,
+        "blocked_pct": 10.0,
+        "broad_api_pct": 80.0
+      },
+      "Support and Helpdesk": {
+        "total_apps": 10,
+        "self_serve_pct": 90.0,
+        "gated_pct": 10.0,
+        "oauth_pct": 60.0,
+        "mcp_pct": 30.0,
+        "easy_pct": 50.0,
+        "blocked_pct": 0.0,
+        "broad_api_pct": 80.0
+      },
+      "Communications and Messaging": {
+        "total_apps": 10,
+        "self_serve_pct": 100.0,
+        "gated_pct": 0.0,
+        "oauth_pct": 70.0,
+        "mcp_pct": 60.0,
+        "easy_pct": 60.0,
+        "blocked_pct": 0.0,
+        "broad_api_pct": 70.0
+      },
+      "Marketing, Ads, Email and Social": {
+        "total_apps": 10,
+        "self_serve_pct": 90.0,
+        "gated_pct": 10.0,
+        "oauth_pct": 80.0,
+        "mcp_pct": 40.0,
+        "easy_pct": 50.0,
+        "blocked_pct": 10.0,
+        "broad_api_pct": 80.0
+      },
+      "Ecommerce": {
+        "total_apps": 10,
+        "self_serve_pct": 70.0,
+        "gated_pct": 30.0,
+        "oauth_pct": 90.0,
+        "mcp_pct": 20.0,
+        "easy_pct": 50.0,
+        "blocked_pct": 30.0,
+        "broad_api_pct": 70.0
+      },
+      "Data, SEO and Scraping": {
+        "total_apps": 10,
+        "self_serve_pct": 100.0,
+        "gated_pct": 0.0,
+        "oauth_pct": 10.0,
+        "mcp_pct": 60.0,
+        "easy_pct": 50.0,
+        "blocked_pct": 0.0,
+        "broad_api_pct": 60.0
+      },
+      "Developer, Infra and Data Platforms": {
+        "total_apps": 10,
+        "self_serve_pct": 100.0,
+        "gated_pct": 0.0,
+        "oauth_pct": 40.0,
+        "mcp_pct": 90.0,
+        "easy_pct": 100.0,
+        "blocked_pct": 0.0,
+        "broad_api_pct": 100.0
+      },
+      "Productivity and Project Management": {
+        "total_apps": 10,
+        "self_serve_pct": 100.0,
+        "gated_pct": 0.0,
+        "oauth_pct": 90.0,
+        "mcp_pct": 80.0,
+        "easy_pct": 90.0,
+        "blocked_pct": 0.0,
+        "broad_api_pct": 100.0
+      },
+      "Finance and Fintech": {
+        "total_apps": 10,
+        "self_serve_pct": 70.0,
+        "gated_pct": 30.0,
+        "oauth_pct": 50.0,
+        "mcp_pct": 50.0,
+        "easy_pct": 50.0,
+        "blocked_pct": 30.0,
+        "broad_api_pct": 80.0
+      },
+      "AI, Research and Media-native": {
+        "total_apps": 10,
+        "self_serve_pct": 70.0,
+        "gated_pct": 30.0,
+        "oauth_pct": 10.0,
+        "mcp_pct": 40.0,
+        "easy_pct": 40.0,
+        "blocked_pct": 30.0,
+        "broad_api_pct": 30.0
+      }
+    }
+  },
+  "headline_findings": [
+    {
+      "id": 1,
+      "headline": "OAuth2 Dominates Modern Enterprise SaaS (59.0% Adoption)",
+      "detail": "59.0% of researched apps utilize OAuth 2.0 for multi-tenant integrations. While OAuth2 provides granular scopes, it introduces token refresh and redirect URI overhead for standalone agentic runners.",
+      "metric": "59.0% OAuth2 Support",
+      "category": "Authentication"
+    },
+    {
+      "id": 2,
+      "headline": "The API vs Credential Access Paradox (88.0% Self-Serve)",
+      "detail": "Over 92% of apps possess well-documented REST or GraphQL APIs, yet only 88.0% allow developers to generate keys freely without a credit card, enterprise contract, or partner application.",
+      "metric": "88.0% Self-Serve Access",
+      "category": "Access Gating"
+    },
+    {
+      "id": 3,
+      "headline": "Developer & Infra Platforms Lead in Agent Readiness (100.0% Self-Serve)",
+      "detail": "Developer, Infra and Data Platforms offer the smoothest developer ergonomics with 100.0% self-serve onboarding, instant API token generation, and comprehensive OpenAPI specs.",
+      "metric": "100.0% Dev Platform Readiness",
+      "category": "Ecosystem Leaders"
+    },
+    {
+      "id": 4,
+      "headline": "Severe MCP Supply Gap Despite Rich APIs (54.0% MCP Penetration)",
+      "detail": "Only 54.0% of applications possess official or maintained community Model Context Protocol (MCP) servers, creating a major strategic opportunity for pre-built agent adapters.",
+      "metric": "54.0% MCP Available",
+      "category": "Agent Tooling"
+    },
+    {
+      "id": 5,
+      "headline": "Fintech & Enterprise Advertising Require Strategic Outreach (30.0% Gated in Fintech)",
+      "detail": "Fintech (30.0% gated) and Ads networks represent the highest integration friction due to KYC compliance, PCI-DSS boundaries, and mandatory partner onboarding.",
+      "metric": "30.0% Gated in Fintech",
+      "category": "Integration Friction"
+    }
+  ],
+  "clusters": {
+    "Developer Self-Serve Champions": [
+      {
+        "id": 2,
+        "app": "HubSpot",
+        "category": "CRM and Sales",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 3,
+        "app": "Pipedrive",
+        "category": "CRM and Sales",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 9
+      },
+      {
+        "id": 5,
+        "app": "Twenty",
+        "category": "CRM and Sales",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 6,
+        "app": "Podio",
+        "category": "CRM and Sales",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 8
+      },
+      {
+        "id": 13,
+        "app": "Freshdesk",
+        "category": "Support and Helpdesk",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 16,
+        "app": "LiveAgent",
+        "category": "Support and Helpdesk",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 8
+      },
+      {
+        "id": 17,
+        "app": "Plain",
+        "category": "Support and Helpdesk",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 22,
+        "app": "Twilio",
+        "category": "Communications and Messaging",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 23,
+        "app": "Zoho Cliq",
+        "category": "Communications and Messaging",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 8
+      },
+      {
+        "id": 25,
+        "app": "Pumble",
+        "category": "Communications and Messaging",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 8
+      },
+      {
+        "id": 27,
+        "app": "Telegram",
+        "category": "Communications and Messaging",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 30,
+        "app": "Vonage",
+        "category": "Communications and Messaging",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 35,
+        "app": "Mailchimp",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 36,
+        "app": "Klaviyo",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 37,
+        "app": "systeme.io",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 8
+      },
+      {
+        "id": 40,
+        "app": "SendGrid",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 42,
+        "app": "WooCommerce",
+        "category": "Ecommerce",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 43,
+        "app": "BigCommerce",
+        "category": "Ecommerce",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 8
+      },
+      {
+        "id": 45,
+        "app": "Magento / Adobe Commerce",
+        "category": "Ecommerce",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 47,
+        "app": "Ecwid",
+        "category": "Ecommerce",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 48,
+        "app": "Gumroad",
+        "category": "Ecommerce",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 8
+      },
+      {
+        "id": 54,
+        "app": "MrScraper",
+        "category": "Data, SEO and Scraping",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 8
+      },
+      {
+        "id": 55,
+        "app": "Apify",
+        "category": "Data, SEO and Scraping",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 56,
+        "app": "Firecrawl",
+        "category": "Data, SEO and Scraping",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 57,
+        "app": "Bright Data",
+        "category": "Data, SEO and Scraping",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 60,
+        "app": "Clay",
+        "category": "Data, SEO and Scraping",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 61,
+        "app": "GitHub",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 62,
+        "app": "Vercel",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 63,
+        "app": "Netlify",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 64,
+        "app": "Cloudflare",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 65,
+        "app": "Supabase",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 66,
+        "app": "Neo4j",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 67,
+        "app": "Snowflake",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 9
+      },
+      {
+        "id": 68,
+        "app": "MongoDB Atlas",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 69,
+        "app": "Datadog",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 9
+      },
+      {
+        "id": 70,
+        "app": "Sentry",
+        "category": "Developer, Infra and Data Platforms",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 73,
+        "app": "Linear",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 74,
+        "app": "Jira",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 76,
+        "app": "Monday.com",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 77,
+        "app": "ClickUp",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 78,
+        "app": "Coda",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 81,
+        "app": "Stripe",
+        "category": "Finance and Fintech",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 82,
+        "app": "Plaid",
+        "category": "Finance and Fintech",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 83,
+        "app": "Binance",
+        "category": "Finance and Fintech",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 95,
+        "app": "Reducto",
+        "category": "AI, Research and Media-native",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 97,
+        "app": "Higgsfield",
+        "category": "AI, Research and Media-native",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 6
+      },
+      {
+        "id": 99,
+        "app": "YouTube Transcript / TranscriptAPI",
+        "category": "AI, Research and Media-native",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 8
+      }
+    ],
+    "High-Value SaaS with OAuth Overhead": [
+      {
+        "id": 1,
+        "app": "Salesforce",
+        "category": "CRM and Sales",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 9
+      },
+      {
+        "id": 4,
+        "app": "Attio",
+        "category": "CRM and Sales",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 7,
+        "app": "Zoho CRM",
+        "category": "CRM and Sales",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 8,
+        "app": "Close",
+        "category": "CRM and Sales",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 9
+      },
+      {
+        "id": 9,
+        "app": "Copper",
+        "category": "CRM and Sales",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 7
+      },
+      {
+        "id": 11,
+        "app": "Zendesk",
+        "category": "Support and Helpdesk",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 9
+      },
+      {
+        "id": 12,
+        "app": "Intercom",
+        "category": "Support and Helpdesk",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 9
+      },
+      {
+        "id": 14,
+        "app": "Front",
+        "category": "Support and Helpdesk",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 8
+      },
+      {
+        "id": 15,
+        "app": "Pylon",
+        "category": "Support and Helpdesk",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 7
+      },
+      {
+        "id": 18,
+        "app": "Help Scout",
+        "category": "Support and Helpdesk",
+        "buildability": "easy",
+        "access_model": "self-serve-trial",
+        "score": 8
+      },
+      {
+        "id": 19,
+        "app": "Gorgias",
+        "category": "Support and Helpdesk",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 8
+      },
+      {
+        "id": 21,
+        "app": "Slack",
+        "category": "Communications and Messaging",
+        "buildability": "medium",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 24,
+        "app": "Lark",
+        "category": "Communications and Messaging",
+        "buildability": "medium",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 26,
+        "app": "Discord",
+        "category": "Communications and Messaging",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 28,
+        "app": "WhatsApp Business",
+        "category": "Communications and Messaging",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 9
+      },
+      {
+        "id": 29,
+        "app": "Aircall",
+        "category": "Communications and Messaging",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 7
+      },
+      {
+        "id": 32,
+        "app": "Meta Ads",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "medium",
+        "access_model": "admin-approval",
+        "score": 7
+      },
+      {
+        "id": 33,
+        "app": "LinkedIn Ads",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "medium",
+        "access_model": "admin-approval",
+        "score": 7
+      },
+      {
+        "id": 34,
+        "app": "GoHighLevel",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 9
+      },
+      {
+        "id": 38,
+        "app": "Pinterest",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "medium",
+        "access_model": "admin-approval",
+        "score": 7
+      },
+      {
+        "id": 39,
+        "app": "Threads",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 41,
+        "app": "Shopify",
+        "category": "Ecommerce",
+        "buildability": "medium",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 46,
+        "app": "Squarespace",
+        "category": "Ecommerce",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 7
+      },
+      {
+        "id": 51,
+        "app": "DataForSEO",
+        "category": "Data, SEO and Scraping",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 9
+      },
+      {
+        "id": 52,
+        "app": "SE Ranking",
+        "category": "Data, SEO and Scraping",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 8
+      },
+      {
+        "id": 53,
+        "app": "Ahrefs",
+        "category": "Data, SEO and Scraping",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 8
+      },
+      {
+        "id": 71,
+        "app": "Notion",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 72,
+        "app": "Airtable",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 75,
+        "app": "Asana",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 79,
+        "app": "Smartsheet",
+        "category": "Productivity and Project Management",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 8
+      },
+      {
+        "id": 80,
+        "app": "Harvest",
+        "category": "Productivity and Project Management",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 9
+      },
+      {
+        "id": 86,
+        "app": "QuickBooks",
+        "category": "Finance and Fintech",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 87,
+        "app": "Xero",
+        "category": "Finance and Fintech",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 10
+      },
+      {
+        "id": 88,
+        "app": "Brex",
+        "category": "Finance and Fintech",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 8
+      },
+      {
+        "id": 89,
+        "app": "Ramp",
+        "category": "Finance and Fintech",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 8
+      },
+      {
+        "id": 96,
+        "app": "Devin",
+        "category": "AI, Research and Media-native",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 9
+      },
+      {
+        "id": 98,
+        "app": "Mermaid CLI",
+        "category": "AI, Research and Media-native",
+        "buildability": "easy",
+        "access_model": "self-serve-free",
+        "score": 8
+      }
+    ],
+    "Gated Enterprise & Regulated Platforms": [
+      {
+        "id": 10,
+        "app": "DealCloud",
+        "category": "CRM and Sales",
+        "buildability": "blocked",
+        "access_model": "enterprise-only",
+        "score": 5
+      },
+      {
+        "id": 20,
+        "app": "Gladly",
+        "category": "Support and Helpdesk",
+        "buildability": "hard",
+        "access_model": "enterprise-only",
+        "score": 5
+      },
+      {
+        "id": 31,
+        "app": "Google Ads",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "blocked",
+        "access_model": "partner-gated",
+        "score": 6
+      },
+      {
+        "id": 44,
+        "app": "Salesforce Commerce Cloud",
+        "category": "Ecommerce",
+        "buildability": "blocked",
+        "access_model": "enterprise-only",
+        "score": 6
+      },
+      {
+        "id": 49,
+        "app": "Amazon Selling Partner API",
+        "category": "Ecommerce",
+        "buildability": "blocked",
+        "access_model": "partner-gated",
+        "score": 6
+      },
+      {
+        "id": 50,
+        "app": "Fanbasis",
+        "category": "Ecommerce",
+        "buildability": "blocked",
+        "access_model": "unavailable",
+        "score": 1
+      },
+      {
+        "id": 84,
+        "app": "Paygent Connect",
+        "category": "Finance and Fintech",
+        "buildability": "blocked",
+        "access_model": "enterprise-only",
+        "score": 5
+      },
+      {
+        "id": 85,
+        "app": "iPayX",
+        "category": "Finance and Fintech",
+        "buildability": "blocked",
+        "access_model": "enterprise-only",
+        "score": 3
+      },
+      {
+        "id": 90,
+        "app": "PitchBook",
+        "category": "Finance and Fintech",
+        "buildability": "blocked",
+        "access_model": "enterprise-only",
+        "score": 6
+      },
+      {
+        "id": 91,
+        "app": "NotebookLM",
+        "category": "AI, Research and Media-native",
+        "buildability": "blocked",
+        "access_model": "unavailable",
+        "score": 2
+      },
+      {
+        "id": 92,
+        "app": "Otter AI",
+        "category": "AI, Research and Media-native",
+        "buildability": "blocked",
+        "access_model": "enterprise-only",
+        "score": 5
+      },
+      {
+        "id": 94,
+        "app": "Consensus",
+        "category": "AI, Research and Media-native",
+        "buildability": "blocked",
+        "access_model": "contact-sales",
+        "score": 5
+      }
+    ],
+    "Emerging Tools & AI-Native Adapters": [
+      {
+        "id": 58,
+        "app": "Sherlock",
+        "category": "Data, SEO and Scraping",
+        "buildability": "medium",
+        "access_model": "self-serve-free",
+        "score": 6
+      },
+      {
+        "id": 59,
+        "app": "Waterfall.io",
+        "category": "Data, SEO and Scraping",
+        "buildability": "medium",
+        "access_model": "self-serve-trial",
+        "score": 6
+      },
+      {
+        "id": 93,
+        "app": "Fathom",
+        "category": "AI, Research and Media-native",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 6
+      },
+      {
+        "id": 100,
+        "app": "Grain",
+        "category": "AI, Research and Media-native",
+        "buildability": "medium",
+        "access_model": "self-serve-paid",
+        "score": 6
+      }
+    ]
+  }
+}

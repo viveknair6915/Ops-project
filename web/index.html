@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Product Ops - Interactive Research & Verification Agent</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app-wrapper">
+    <header class="app-header">
+      <div class="app-title">
+        <h1>AI Product Ops Research System</h1>
+        <p>Evidence-grounded 100-app researcher and human verification console</p>
+      </div>
+      <div>
+        <a href="../output/case-study.html" target="_blank" style="color: var(--accent-cyan); text-decoration: none; font-weight: 600; font-size: 0.9rem;">View Standalone Case Study &rarr;</a>
+      </div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('tab-research')">Live App Researcher</button>
+      <button class="tab-btn" onclick="switchTab('tab-audit')">Human Verification Inspector</button>
+    </div>
+
+    <!-- Tab 1: Live Researcher -->
+    <div id="tab-research" class="tab-content active">
+      <div class="runner-card">
+        <h3 style="color: #fff; margin-bottom: 16px;">Execute Multi-Step Research</h3>
+        <div class="form-group">
+          <label for="appSelect">Select Application from 100-App Catalog</label>
+          <select id="appSelect" class="select-input"></select>
+        </div>
+        <button class="btn-primary" onclick="runLiveResearch()">Run Research Pipeline</button>
+
+        <div class="result-box" id="researchOutput">
+          <span style="color: #64748b;">Select an application above and click "Run Research Pipeline" to inspect the agent execution flow...</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Human Verification Console -->
+    <div id="tab-audit" class="tab-content">
+      <div class="audit-card">
+        <h3 style="color: #fff; margin-bottom: 8px;">Human-in-the-Loop Audit Console</h3>
+        <p style="font-size: 0.85rem; color: var(--text-sub); margin-bottom: 20px;">Review the 20-app stratified sample and record ground-truth verifications.</p>
+        <div class="audit-grid" id="auditGrid"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
