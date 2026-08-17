@@ -738,14 +738,78 @@ def compile_html_case_study():
       border-top: 1px solid var(--border-color);
     }}
 
+    /* Top Navigation Bar */
+    .top-nav {{
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 12px 0;
+    }}
+    .nav-content {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }}
+    .nav-brand {{
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }}
+    .nav-links {{
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }}
+    .nav-btn {{
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+    }}
+    .nav-btn:hover {{ color: #ffffff; }}
+    .nav-btn.active {{
+      background: rgba(99, 102, 241, 0.15);
+      border: 1px solid rgba(99, 102, 241, 0.4);
+      color: #c7d2fe;
+    }}
+    .nav-btn.btn-highlight {{
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-indigo));
+      color: #ffffff;
+      font-weight: 700;
+      box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+    }}
+    .nav-btn.btn-highlight:hover {{
+      opacity: 0.9;
+    }}
+
     @media (max-width: 768px) {{
       h1 {{ font-size: 2rem; }}
       .opp-grid, .hitl-split, .accuracy-progression {{ grid-template-columns: 1fr; }}
       .kpi-grid {{ grid-template-columns: repeat(2, 1fr); }}
+      .nav-content {{ flex-direction: column; gap: 8px; }}
     }}
   </style>
 </head>
 <body>
+
+  <nav class="top-nav">
+    <div class="container nav-content">
+      <span class="nav-brand">🌐 100-App AI Product Ops</span>
+      <div class="nav-links">
+        <a href="#" class="nav-btn active">📊 Case Study</a>
+        <a href="/web/index.html" class="nav-btn btn-highlight">🤖 Launch Interactive Agent UI &rarr;</a>
+      </div>
+    </div>
+  </nav>
 
   <header>
     <div class="container">

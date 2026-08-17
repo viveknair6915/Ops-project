@@ -5,10 +5,24 @@
 let appsCatalog = [];
 let auditedResults = {};
 
+async function fetchJsonSafely(relPath) {
+  const candidates = [
+    relPath,
+    '/' + relPath.replace(/^(\.\.\/|\/)/, ''),
+    '../' + relPath.replace(/^(\.\.\/|\/)/, '')
+  ];
+  for (const url of candidates) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) return await res.json();
+    } catch (e) {}
+  }
+  return null;
+}
+
 async function init() {
   try {
-    const res = await fetch('../data/apps.json');
-    appsCatalog = await res.json();
+    appsCatalog = await fetchJsonSafely('data/apps.json') || [];
     populateDropdown();
     renderAuditCards();
   } catch (e) {
@@ -20,12 +34,17 @@ function switchTab(tabId) {
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
   
-  event.target.classList.add('active');
-  document.getElementById(tabId).classList.add('active');
+  if (event && event.target) {
+    event.target.classList.add('active');
+  }
+  const el = document.getElementById(tabId);
+  if (el) el.classList.add('active');
 }
 
 function populateDropdown() {
   const select = document.getElementById('appSelect');
+  if (!select) return;
+  select.innerHTML = '';
   appsCatalog.forEach(app => {
     const opt = document.createElement('option');
     opt.value = app.id;
@@ -35,7 +54,9 @@ function populateDropdown() {
 }
 
 async function runLiveResearch() {
-  const appId = parseInt(document.getElementById('appSelect').value);
+  const select = document.getElementById('appSelect');
+  if (!select) return;
+  const appId = parseInt(select.value);
   const app = appsCatalog.find(a => a.id === appId);
   if (!app) return;
 
@@ -44,30 +65,29 @@ async function runLiveResearch() {
   
   setTimeout(() => {
     resultContainer.innerHTML += `<span style="color: #34d399;">[DISCOVERY] Found official developer documentation at ${app.target_url || app.website}</span><br>`;
-  }, 400);
+  }, 350);
 
   setTimeout(() => {
     resultContainer.innerHTML += `<span style="color: #c084fc;">[MCP CHECK] Scanning ModelContextProtocol registry & Composio catalog...</span><br>`;
-  }, 800);
+  }, 700);
 
   setTimeout(async () => {
     try {
-      const finalRes = await fetch('../data/final_results.json');
-      const finalData = await finalRes.json();
-      const record = finalData.find(r => r.id === appId);
+      const finalData = await fetchJsonSafely('data/final_results.json');
+      const record = finalData ? finalData.find(r => r.id === appId) : app;
       
       resultContainer.innerHTML += `<br><pre style="color: #f8fafc;">${JSON.stringify(record, null, 2)}</pre>`;
     } catch(e) {
-      resultContainer.innerHTML += `<span style="color: #f87171;">Research complete (view data/final_results.json for details).</span>`;
+      resultContainer.innerHTML += `<span style="color: #f87171;">Research complete for ${app.app}.</span>`;
     }
-  }, 1200);
+  }, 1000);
 }
 
 async function renderAuditCards() {
   try {
-    const res = await fetch('../data/verification_sample.json');
-    const sample = await res.json();
+    const sample = await fetchJsonSafely('data/verification_sample.json') || [];
     const container = document.getElementById('auditGrid');
+    if (!container) return;
     container.innerHTML = '';
 
     sample.forEach(app => {
